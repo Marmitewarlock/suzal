@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Suzy Collects Hobbies</title>
+<link rel="stylesheet" href="theme.css">
+<link rel="icon" type="image/png" href="/favicon.png">
+</head>
+<body>
+  <div class="rv-layout">
+    <aside class="rv-sidebar">
+      <header class="rv-blog-header">
+        <h1>Suzy Collects Hobbies</h1>
+      </header>
+      <nav class="rv-sidebar-nav">
+        <a href="./">Home</a>
+        <a href="blog/">Blog</a>
+        <a href="zines/">Zines</a>
+        <a href="poetry/">Poetry</a>
+      </nav>
+    </aside>
+
+    <main class="rv-content">
+      <div class="rv-crest-line"></div>
+
+      <div class="rv-two-col">
+        <div>
+          <h2>Hello!</h2>
+          <h1>I'm Suzy</h1>
+          <p>As a collector of too many/not enough hobbies I wanted a place online for them to congregate away from meta and the like. I've faffed around with different plaforms but really, having your own domain just feels so much more free. I'm currently getting everything set up with at proto and rss and using various template and my scant knowledge of css and html to fanagle this.</p>
+        </div>
+        <div>
+          <figure>
+            <img src="profilepic.png" alt="an illustrated cubist style portrait of a ginger woman with glasses on an armchair holding a coffee cup and a notebook">
+            <figcaption>Artwork by the amazing Melody Phelan-Clark</figcaption>
+          </figure>
+        </div>
+      </div>
+
+      <footer class="site-footer">
+        <nav class="rv-sidebar-nav">
+          <a href="https://bsky.app/profile/suz.al">bluesky</a>
+          <a href="https://www.youtube.com/suzetube">youtube</a>
+          <a href="https://www.instagram.com/linum_catharticum">poetry &amp; zines instagram</a>
+          <a href="https://www.instagram.com/tedwardspawprints">3D printing</a>
+          <a href="https://www.beechbooks.co.uk">i've been designing notebooks</a>
+        </nav>
+      </footer>
+    </main>
+  </div>
+
+  <button class="rv-theme-toggle" id="theme-toggle" aria-label="Toggle dark mode">🌙</button>
+
+  <script>
+    const themeToggleBtn = document.getElementById("theme-toggle");
+    const prefersDark = window.matchMedia("(prefers-color-scheme: dark)").matches;
+    const savedTheme = localStorage.getItem("rv-theme");
+
+    function applyTheme(isDark) {
+      document.documentElement.classList.toggle("theme-dark", isDark);
+      themeToggleBtn.textContent = isDark ? "☀️" : "🌙";
+    }
+
+    applyTheme(savedTheme ? savedTheme === "dark" : prefersDark);
+
+    themeToggleBtn.addEventListener("click", () => {
+      const isDark = !document.documentElement.classList.contains("theme-dark");
+      applyTheme(isDark);
+      localStorage.setItem("rv-theme", isDark ? "dark" : "light");
+    });
+  </script>
+</body>
+</html>
