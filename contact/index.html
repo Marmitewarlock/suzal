@@ -33,45 +33,31 @@
       websites, notebooks, or whatever hobby has most recently
       captured your attention? Drop me a message.
     </p>
+<form id="contact-form" class="rv-contact-form">
+  <label for="message">Your Message</label>
 
-    <form
-      class="rv-contact-form"
-      action="mailto:subs@suz.al"
-      method="post"
-      enctype="text/plain">
+  <textarea
+    id="message"
+    rows="8"
+    placeholder="Type your message here..."
+    required></textarea>
 
-      <label for="name">Name</label>
-      <input
-        type="text"
-        id="name"
-        name="Name"
-        required>
+  <button type="submit">
+    Send Message
+  </button>
+</form>
 
-      <label for="email">Email</label>
-      <input
-        type="email"
-        id="email"
-        name="Email"
-        required>
+<script>
+document.getElementById('contact-form').addEventListener('submit', function(e) {
+  e.preventDefault();
 
-      <label for="subject">Subject</label>
-      <input
-        type="text"
-        id="subject"
-        name="Subject">
+  const message = document.getElementById('message').value;
 
-      <label for="message">Message</label>
-      <textarea
-        id="message"
-        name="Message"
-        rows="8"
-        required></textarea>
+  window.location.href =
+    `mailto:hello@suz.al?body=${encodeURIComponent(message)}`;
+});
+</script>
 
-      <button type="submit">
-        Send Message
-      </button>
-    </form>
-  </div>
 
   <div>
     <h2>A Small Caveat</h2>
