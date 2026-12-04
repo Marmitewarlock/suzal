@@ -270,19 +270,26 @@ body {
       <a href="../poetry/">Poetry</a>
     </nav>
 <BLOCKQUOTE><p class="rv-small"><i>I would love for you to subscribe as I continue writing about hobbies, the horrible little world and occasionally my back hole.</p></i></blockquote>
-<form class="rv-subscribe-form" action="https://api.follow.it/subscription-form/M2cwK0lUWmJnZldmTzFZSWVCQm5LNnpkbnRmMzIrY0srMmFxVVNEWEppQnF0Nk4zZFViamh3WldYQmZ2eTNsQUxlcVpBZXBQbHJqZHplNGRHN3J3bjc1QVZCbFZoWDk4SFNMWEtGVDlGTHprNjA5Y0FIcmxmc254RFNrdmFYLzZ8US9CZy9xMk5PUzd3bTZTeDZUVkYxQ2ZSdGw3blFHQ2RwRjVsSjJuRndCdz0=/8" method="post">
-  <label for="rv-email">Get new posts by email:</label>
-  <input type="email" id="rv-email" name="email" placeholder="Enter your email" required>
+
   <button type="submit" class="rv-subscribe-btn">
     <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true">
       <circle cx="5.5" cy="18.5" r="2.5"/>
       <path d="M4 10.5v3c5.8 0 10.5 4.7 10.5 10.5h3C17.5 16.7 11.3 10.5 4 10.5z" transform="translate(0,-4)"/>
       <path d="M4 4v3c9.4 0 17 7.6 17 17h3C24 12.7 15.3 4 4 4z" transform="translate(0,-4)"/>
     </svg>
-    Subscribe
+    Subscribe via email
   </button>
 </form>
+<script>
+document.getElementById('newsletter-form').addEventListener('submit', function(e) {
+  e.preventDefault();
 
+  const message = document.getElementById('message').value;
+
+  window.location.href =
+    `mailto:subscribe@suz.al?subject=Subscribe&body=${encodeURIComponent(message)}`;
+});
+</script>
 
   </aside>
 
