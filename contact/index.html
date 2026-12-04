@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Suzy Collects Hobbies</title>
+<title>Suzy Sends Emails</title>
 <link rel="stylesheet" href="theme.css">
 <link rel="icon" type="image/png" href="/favicon.png">
 </head>
@@ -22,21 +22,79 @@
     </aside>
 
     <main class="rv-content">
-      <div class="rv-crest-line"></div>
+     <div class="rv-crest-line"></div>
 
-      <div class="rv-two-col">
-        <div>
-          <h2>Hello!</h2>
-          <h1>I'm Suzy</h1>
-          <p>As a collector of too many/not enough hobbies I wanted a place online for them to congregate away from meta and the like. I've faffed around with different plaforms but really, having your own domain just feels so much more free. I'm currently getting everything set up with at proto and rss and using various template and my scant knowledge of css and html to fanagle this.</p>
-        </div>
-        <div>
-          <figure>
-            <img src="profilepic.png" alt="an illustrated cubist style portrait of a ginger woman with glasses on an armchair holding a coffee cup and a notebook">
-            <figcaption>Artwork by the amazing Melody Phelan-Clark</figcaption>
-          </figure>
-        </div>
-      </div>
+<div class="rv-two-col">
+  <div>
+    <h2>Get in Touch</h2>
+
+    <p>
+      Fancy chatting about books, poetry, zines, 3D printing,
+      websites, notebooks, or whatever hobby has most recently
+      captured your attention? Drop me a message.
+    </p>
+
+    <form
+      class="rv-contact-form"
+      action="mailto:hello@suz.al"
+      method="post"
+      enctype="text/plain">
+
+      <label for="name">Name</label>
+      <input
+        type="text"
+        id="name"
+        name="Name"
+        required>
+
+      <label for="email">Email</label>
+      <input
+        type="email"
+        id="email"
+        name="Email"
+        required>
+
+      <label for="subject">Subject</label>
+      <input
+        type="text"
+        id="subject"
+        name="Subject">
+
+      <label for="message">Message</label>
+      <textarea
+        id="message"
+        name="Message"
+        rows="8"
+        required></textarea>
+
+      <button type="submit">
+        Send Message
+      </button>
+    </form>
+  </div>
+
+  <div>
+    <h2>A Small Caveat</h2>
+
+    <p>
+      Pressing "Send Message" will open your email application with the
+      message ready to send.
+    </p>
+
+    <p>
+      This website doesn't collect or store your information anywhere.
+    </p>
+
+    <p>
+      If your device doesn't have an email application set up,
+      you can contact me directly at:
+    </p>
+
+    <p>
+      <a href="mailto:hello@suz.al">hello@suz.al</a>
+    </p>
+  </div>
+</div>
 
       <footer class="site-footer">
         <nav class="rv-sidebar-nav">
