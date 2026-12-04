@@ -79,6 +79,7 @@
           a stacked list.
   v5.6 — Added .rv-small, a smaller-text class
           (0.9rem) for paragraphs, spans and wrappers.
+v5.7 - form bits
 ──────────────────────────────────────────────*/
 
 @import url("https://fonts.googleapis.com/css2?family=Questrial&display=swap");
@@ -795,4 +796,45 @@ figure:hover figcaption {
  
 .rv-btn-pink:hover {
   background: #c86eff;
+}
+
+/*──────────────────────────────────────────────
+Contact form
+──────────────────────────────────────────────*/
+
+.rv-contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  margin-top: 1rem;
+}
+
+.rv-contact-form label {
+  font-weight: 600;
+}
+
+.rv-contact-form input,
+.rv-contact-form textarea {
+  width: 100%;
+  padding: 0.8rem;
+  border: 1px solid var(--border-color, #ccc);
+  border-radius: 4px;
+  background: var(--surface-color, transparent);
+  color: inherit;
+  font: inherit;
+  box-sizing: border-box;
+}
+
+.rv-contact-form textarea {
+  resize: vertical;
+  min-height: 10rem;
+}
+
+.rv-contact-form button {
+  align-self: flex-start;
+  padding: 0.8rem 1.5rem;
+  font: inherit;
+  cursor: pointer;
+  border: none;
+  border-radius: 4px;
 }
